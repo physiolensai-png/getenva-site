@@ -4,14 +4,14 @@ description: "How Enva handles your health data: what stays on your device, what
 url: https://getenva.ai/privacy
 markdown_url: https://getenva.ai/privacy.md
 site: Enva
-last_modified: 2026-11-13
+last_modified: 2026-12-13
 ---
 
 # Privacy Policy
 
 *Legal*
 
-Last updated: November 13, 2026
+Last updated: December 13, 2026
 
 Let's be straightforward with each other.
 
@@ -46,7 +46,7 @@ While your health data stays on your phone, we do collect a limited amount of in
 
 **C. Bug reports and crash diagnostics**
 
-- **MetricKit:** If the app crashes or hangs, Apple's MetricKit framework produces a diagnostic report (crash or hang type, technical stack traces, app version, OS version, device model). The app forwards that report to our backend on Google Cloud. No health data is included.
+- **Crash and hang reports:** If the app crashes or hangs, Apple's MetricKit framework gives the app a diagnostic report (crash or hang type, technical details of where it happened in the app, app version, OS version, device model). If you turned on Analytics and Error Reports (during onboarding, or in Settings under What We Collect), the app sends it to our backend on Google Cloud automatically. If that switch is off, the app sends nothing on its own. It asks you first, and sends a report only if you tap Send. The same applies to errors the app catches itself, such as a failed AI request. An error report holds the error code and a short description, up to 30 recent in-app events, and your app version, OS version, device model and available memory. On the screen Enva shows if it cannot open your data, a report is sent only if you tap Send Error Report there. No health data is included.
 - **Report a Bug:** If you submit a bug report through Settings → Report a Bug, we collect your written description, up to 30 recent in-app events (a breadcrumb log of actions, not health records), your device model and OS version, and optionally a screenshot you choose to attach. This is sent to our backend and retained for up to 12 months for debugging purposes.
 
 **D. AI-generated inferences**
@@ -57,6 +57,10 @@ When you use AI features, Enva computes inferences from your health data — suc
 
 - **Thumbs up or down:** When you rate an AI response, Enva records which part of the app it was given in, which version of the prompt produced it, and your anonymous device ID. It does not include your question, the reply, or any health data. Ratings are kept for up to 90 days.
 - **Support tickets:** After a thumbs-down you can open a ticket. If you tap Send, we receive what you wrote, an optional reason, your device model, iOS and app version, language and time zone, and recent in-app events (a breadcrumb log of actions, not health records). The ticket is stored and emailed to support@getenva.ai, and is kept for up to 12 months. A screenshot is included only if you attach one. It is emailed to support and is not stored in our database. The app never takes one on its own.
+
+**Cycle Tracking**
+
+Cycle Tracking is off until you turn it on in Settings, under Cycle Tracking, and it cannot be turned on while your profile is set to male. If you turn it on, you can log periods yourself, and Enva asks Apple Health, in its own permission prompt, for permission to read menstrual flow so it can start from history you already have. Enva only reads cycle data from Apple Health. It never writes it. Your cycle data (period dates, flow and symptoms) stays on your device. It is analyzed on your phone, and it is never uploaded or sold. It is part of Enva's on-device backup described in Section 5. It leaves your device only if you choose to turn on "Share with Enva Intelligence" in the Cycle Tracking settings, which is off by default. Your cycle can change how your recovery, sleep and heart rate variability scores are worked out on your device. That effect is rolled into each overall score: Enva does not send how much it changed any score or why. If you do turn sharing on, an AI request also includes the name of your current phase (during a period this can include a flow level such as Heavy) and short plain-language notes when something looks different from your usual pattern. Your logged dates and symptoms are never sent. You can remove everything Enva holds about your cycles in Settings, Cycle Tracking, Delete all data. This does not change anything in Apple Health.
 
 ## 2F. Accounts and data you connect
 
@@ -84,6 +88,7 @@ Enva Intelligence is opt-in. If you choose not to enable it during onboarding, n
 - **Body and Insights features** additionally include: weight, BMI, and body fat percentage (if you've entered them), and nutrition macro totals.
 - **AI Chat** additionally includes: blood work values you've imported, goal notes you've typed, and the messages in your current conversation.
 - **Workout analysis** additionally includes: session notes you've typed for that workout.
+- **Cycle phase** is included only if you turned on Cycle Tracking and also turned on "Share with Enva Intelligence" there (off by default): the current phase name (during a period this can include a flow level such as Heavy) and short plain-language notes when something looks different from your usual pattern. Never your logged dates or symptoms. See Section 2.
 - **Recipes and meals** include what you type or paste to use them: a description of a meal, a pasted recipe, the ingredients you have, how long you have, and any foods to avoid. Screenshots of recipes are read on your phone first, and only the text is sent. Our backend uses this only to produce the result. It does not store it or write it to its logs.
 
 **How the data travels — two paths:**
@@ -99,7 +104,7 @@ Enva Intelligence is opt-in. If you choose not to enable it during onboarding, n
 
 **Conversation history.** Your AI chat history is stored locally on your device. It is not stored on our servers. If you delete the app, your conversation history is gone.
 
-**Reproductive health.** Reproductive health data (menstrual cycle, fertility metrics) is not included in any AI context block by default. It stays on your device unless you explicitly type it into a chat message.
+**Reproductive health.** Your cycle data stays on your device. Nothing about your cycle is included in an AI request unless you turn on "Share with Enva Intelligence" in the Cycle Tracking settings, which is off by default. See Section 2 for what is sent if you do. Anything you type into a chat message is part of that conversation.
 
 ## 4. How We Share Your Information
 
@@ -120,13 +125,14 @@ We only share the limited data we collect (like your email or anonymized analyti
 
 We use commercially reasonable security measures, including AES-256 encryption at rest and TLS in transit, to protect the limited data we do hold.
 
-- **Health data on-device:** Stored in an encrypted SwiftData database protected by iOS file protection. You control retention — when you delete the Enva app, your local data is permanently deleted.
+- **Health data on-device:** Stored in an encrypted SwiftData database protected by iOS file protection. You control retention. Settings, Delete All Data first asks our servers to delete what they hold for your anonymous ID. If Enva cannot reach them, it tells you and lets you choose to delete on your device only. It then erases everything Enva holds on your device, including its backup file, widget data, and sign-ins to services you connected. Deleting the Enva app also removes your local data. Neither touches what is in Apple Health.
+- **The backup on your device:** Enva keeps a backup file of what you have entered in Enva (not data that came from Apple Health or a connected service), on your device, so you can restore it if something goes wrong. It is included in your own iPhone backup if you use one, and Enva does not upload it. Enva cannot export it, except from the screen it shows if it cannot open your data, where you can choose to save a copy. If you save a copy, it is yours to keep safe: it holds what you entered, such as your food log, body measurements, cycle log, and blood work, and the protection iOS gives the file on your device does not follow the copy. Restoring from a saved file reads it on your device only.
 - **Garmin data in transit:** Held on our servers only until your phone has collected it, then deleted, and in any case deleted within 30 days.
 - **Bug reports:** Retained for up to 12 months and then deleted.
 - **AI feedback:** Ratings are kept for up to 90 days and support tickets for up to 12 months, then deleted.
 - **Generated insights and rejected replies:** A generated insight is kept for up to a day. A reply that fails a safety check is kept for up to 30 days.
 - **PostHog analytics:** Retained in anonymized, aggregated form. No health data is included.
-- **Crash reports (MetricKit):** Retained for up to 12 months and then deleted.
+- **Crash and error reports:** Retained for up to 12 months and then deleted.
 - **Subscription and contact data:** Retained as long as your account is active or as required by law.
 
 ## 6. Children's Privacy
@@ -141,11 +147,11 @@ Because we do not store your raw health data on our servers, these rights primar
 
 Your health and workout data lives on your phone. You can see everything you entered in Enva, and everything you connected from Apple Health, Peloton or Orangetheory, in the app. That data is yours. These are your rights, and how they work here:
 
-- **Right to know or access:** Everything you entered or connected is visible in the app, and you can save what you entered as a backup file from Settings (Backup and Restore), on any plan, at no charge. For the limited data we hold (your email address, support messages, bug and feedback reports, and the device ID if you give it to us), email us and we will tell you what we have. We can only find data linked to an email address or device ID you provide.
+- **Right to know or access:** Everything you entered or connected is visible in the app, and Enva does not currently offer a file export. For the limited data we hold (your email address, support messages, bug and feedback reports, and the device ID if you give it to us), email us and we will tell you what we have. We can only find data linked to an email address or device ID you provide.
 - **Right to delete:** Your health data is on your phone, and you can erase it at any time with Settings, Delete All Data, or by deleting the app. We hold very little else (see Section 2). If you email [privacy@getenva.ai](mailto:privacy@getenva.ai), we will delete anything we can find linked to your email address or device ID, or tell you we have nothing.
 - **Right to correct:** You can edit or remove any entry in the app. For the data we hold, ask us.
 - **Right to opt out of sale or sharing:** We do not sell or share your personal data for targeted advertising. This right is satisfied by our practices.
-- **Right to data portability:** The backup file holds what you entered yourself in Enva: manually logged workouts, strength sets, nutrition, supplements and blood work. Data from Apple Health, Peloton, Orangetheory and other connected services stays with those services, so ask them for a copy of it. We do not charge for any of this, and we do not make privacy requests depend on your subscription plan.
+- **Right to data portability:** Enva keeps a backup file of what you entered yourself on your device, but it cannot export it, except from the screen it shows if it cannot open your data (see Section 5). Data from Apple Health, Peloton, Orangetheory and other connected services stays with those services, so ask them for a copy of it. If you ask for a copy of what we hold, email us. We do not charge for any of this, and we do not make privacy requests depend on your subscription plan.
 
 **Scores and calculations.** Enva calculates scores and estimates from your data on your device, such as the Enva Health Score, recovery, and VO2 Max estimates, and shows them to you in the app. We do not keep them on our servers. The methods behind them are proprietary, so the backup file and our responses to requests do not include our formulas or how they are built. Some calculated values may be saved with your records on your device and may appear in a backup file. We will honor your rights as applicable law requires.
 
