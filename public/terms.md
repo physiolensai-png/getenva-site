@@ -4,14 +4,14 @@ description: "The terms for using Enva, including your account, subscriptions, h
 url: https://getenva.ai/terms
 markdown_url: https://getenva.ai/terms.md
 site: Enva
-last_modified: 2026-11-16
+last_modified: 2026-12-13
 ---
 
 # Terms of Service
 
 *Legal*
 
-Last updated: November 16, 2026
+Last updated: December 13, 2026
 
 Let's be straightforward with each other.
 
@@ -80,7 +80,7 @@ IF YOU THINK YOU ARE EXPERIENCING A MEDICAL EMERGENCY, IMMEDIATELY CALL 911 OR Y
 
 Your privacy isn't an afterthought — it's a design decision we made before writing a single line of code.
 
-By using the Services, you agree to our [Privacy Policy](https://getenva.ai/privacy), which is incorporated into these Terms by reference. Because we don't store your health data on our servers, we don't have a traditional data retention schedule for it. Your data lives on your device. You control it: you can save a backup of what you entered from Settings (Backup and Restore) and erase everything on your device with Delete All Data. See Section 7 of our [Privacy Policy](https://getenva.ai/privacy) for how your privacy rights work.
+By using the Services, you agree to our [Privacy Policy](https://getenva.ai/privacy), which is incorporated into these Terms by reference. Because we don't store your health data on our servers, we don't have a traditional data retention schedule for it. Your data lives on your device. You control it: Enva keeps a backup of what you entered on your device, which you can restore from Settings (Backup and Restore), and you can erase everything on your device with Delete All Data. See Section 7 of our [Privacy Policy](https://getenva.ai/privacy) for how your privacy rights work.
 
 Where required by applicable law, you will be prompted to provide explicit consent before any sensitive data is processed or transmitted.
 

@@ -959,7 +959,7 @@ Yes. Most of Enva's processing happens on your device: your Health Score, Biolog
 
 ### Can I back up or delete my data?
 
-Yes to both, from Settings. Backup and Restore saves a backup file of everything you entered in Enva (manual workouts, strength, nutrition, supplements, blood work), and you can restore it later. Data from Apple Health and connected services is not in the file; it re-syncs when you reconnect. Delete All Data permanently removes every session, connected account, and setting from your device. It cannot be undone. It does not remove anything from Apple Health, including nutrition entries and water that Enva wrote there with your permission. To delete those, open the Health app and go to Sharing, then Apps, then Enva. See [About](https://getenva.ai/about) for what this looks like. For any other privacy request, email [privacy@getenva.ai](mailto:privacy@getenva.ai).
+Yes to both, from Settings. Enva keeps a backup of everything you entered (manual workouts, strength, nutrition, supplements, blood work) on your device, and it is part of your iPhone backup if you use one. Settings, Backup and Restore brings it back on a new phone or after a reinstall. Enva does not export that file, except from the screen it shows if it cannot open your data. Data from Apple Health and connected services is not in the file; it re-syncs when you reconnect. Delete All Data permanently removes every session, connected account, and setting from your device. It cannot be undone. It does not remove anything from Apple Health, including nutrition entries and water that Enva wrote there with your permission. To delete those, open the Health app and go to Sharing, then Apps, then Enva. See [About](https://getenva.ai/about) for what this looks like. For any other privacy request, email [privacy@getenva.ai](mailto:privacy@getenva.ai).
 
 ### What is the Enva Health Score and how is it calculated?
 
@@ -1188,7 +1188,7 @@ Source: https://getenva.ai/terms
 
 *Legal*
 
-Last updated: November 16, 2026
+Last updated: December 13, 2026
 
 Let's be straightforward with each other.
 
@@ -1257,7 +1257,7 @@ IF YOU THINK YOU ARE EXPERIENCING A MEDICAL EMERGENCY, IMMEDIATELY CALL 911 OR Y
 
 Your privacy isn't an afterthought — it's a design decision we made before writing a single line of code.
 
-By using the Services, you agree to our [Privacy Policy](https://getenva.ai/privacy), which is incorporated into these Terms by reference. Because we don't store your health data on our servers, we don't have a traditional data retention schedule for it. Your data lives on your device. You control it: you can save a backup of what you entered from Settings (Backup and Restore) and erase everything on your device with Delete All Data. See Section 7 of our [Privacy Policy](https://getenva.ai/privacy) for how your privacy rights work.
+By using the Services, you agree to our [Privacy Policy](https://getenva.ai/privacy), which is incorporated into these Terms by reference. Because we don't store your health data on our servers, we don't have a traditional data retention schedule for it. Your data lives on your device. You control it: Enva keeps a backup of what you entered on your device, which you can restore from Settings (Backup and Restore), and you can erase everything on your device with Delete All Data. See Section 7 of our [Privacy Policy](https://getenva.ai/privacy) for how your privacy rights work.
 
 Where required by applicable law, you will be prompted to provide explicit consent before any sensitive data is processed or transmitted.
 
