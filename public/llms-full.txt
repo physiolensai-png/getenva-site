@@ -959,11 +959,11 @@ Search the food catalog first, which includes restaurant menu items and alcohol,
 
 ### How do I add blood work?
 
-There are two ways: upload a lab PDF or enter the values by hand. Enva Intelligence only brings your labs into an answer when you ask about them.
+There are two ways: upload a lab PDF or enter the values by hand. With Enva Intelligence on, your blood work can be part of a chat answer.
 
 ### What can I ask Enva Intelligence, and how many questions do I get?
 
-Ask about your training, food, sleep, recovery and labs, have it build a workout from the equipment you have, find a recipe, or explain what a score means. You can ask up to 20 questions a day. It answers from your own data, using the part that fits your question, and blood work is only included when you ask about it. It is not medical advice.
+Ask about your training, food, sleep, recovery and labs, have it build a workout from the equipment you have, find a recipe, or explain what a score means. You can ask up to 20 questions a day. It answers from your own data, using the part that fits your question. It is not medical advice.
 
 ### Is my health data safe?
 
@@ -1011,7 +1011,7 @@ Source: https://getenva.ai/privacy
 
 *Legal*
 
-Last updated: December 13, 2026
+Last updated: December 22, 2026
 
 Let's be straightforward with each other.
 
@@ -1098,7 +1098,7 @@ Enva Intelligence is opt-in. If you choose not to enable it during onboarding, n
 
 **Device identity.** Your app is associated with an anonymous Firebase device ID — a stable per-install identifier used for AI quota tracking and to associate your conversation history within the app. This ID is not linked to your name, Apple ID, or email address. It is stored in your device's Keychain and survives app updates but is reset on reinstall.
 
-**What our AI service provider does not do.** Your data is not retained by our AI service provider after your response is generated, and is not used to train AI models. For details, refer to our AI service provider's data processing terms.
+**What our AI service provider does not do.** Your data is not used to train AI models. Our AI service provider deletes requests and responses within 30 days, unless it has to keep them longer to enforce its usage policy or to comply with the law. For details, refer to our AI service provider's data processing terms.
 
 **AI transparency statement: Garmin data.** Garmin data is included in an AI request only if you turn on **Settings, Enva Intelligence, Use Garmin data**, which is off by default. When it is on, computed summaries from your Garmin data (for example, your average sleep or Body Battery) can be part of the context sent to our AI service provider, Anthropic, to generate your response. Raw Garmin records are not sent. You can turn this off at any time, and it stops all future use of Garmin data in AI requests. Garmin data, and anything derived from it, is never used to train, evaluate, or improve AI models, by us or by our AI service provider.
 
@@ -1200,7 +1200,7 @@ Source: https://getenva.ai/terms
 
 *Legal*
 
-Last updated: December 13, 2026
+Last updated: December 22, 2026
 
 Let's be straightforward with each other.
 
@@ -1241,7 +1241,7 @@ Here's exactly what does and doesn't leave your device.
 - **Garmin data (only if you connect Garmin).** Garmin sends your data to a server rather than letting your phone request it, so it passes through our backend on Google Cloud. We keep it only until your phone has received it, delete it then, and in any case delete it within 30 days. It is never sold, and Garmin data is never used to train AI models. It reaches our AI service provider only if you turn on Garmin data for Enva Intelligence. See [Privacy Policy §2F](https://getenva.ai/privacy#garmin).
 - **Bug reports.** If you submit a bug report through Settings → Report a Bug, we collect your written description, up to 30 recent in-app events, device information, and an optional screenshot you choose to attach.
 - **Crash diagnostics.** If the app crashes or hangs, Apple's MetricKit produces a diagnostic report (no health data) that the app forwards to our backend on Google Cloud.
-- **Recipes, meals and documents (opt-in).** If you use Enva Intelligence to estimate a meal, import or create a recipe, or read a photo or document, what you type, paste or upload is sent to our AI service provider through our backend to produce the result. It is not stored.
+- **Recipes, meals and documents (opt-in).** If you use Enva Intelligence to estimate a meal, import or create a recipe, or read a photo or document, what you type, paste or upload is sent to our AI service provider through our backend to produce the result. Our backend does not store it, and our AI service provider deletes it within 30 days unless it has to keep it longer for safety or legal reasons.
 - **AI feedback and support tickets.** If you rate an AI response, we record which part of the app and which prompt version it came from. If you send a support ticket, we collect what you wrote and basic device information. See [Privacy Policy §2E](https://getenva.ai/privacy#ai).
 
 **Anonymous device identity.** Your app is associated with an anonymous Firebase device ID — a stable per-install identifier used for AI quota tracking. It is not linked to your name or Apple ID.

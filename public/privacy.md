@@ -4,14 +4,14 @@ description: "How Enva handles your health data: what stays on your device, what
 url: https://getenva.ai/privacy
 markdown_url: https://getenva.ai/privacy.md
 site: Enva
-last_modified: 2026-12-13
+last_modified: 2026-12-22
 ---
 
 # Privacy Policy
 
 *Legal*
 
-Last updated: December 13, 2026
+Last updated: December 22, 2026
 
 Let's be straightforward with each other.
 
@@ -98,7 +98,7 @@ Enva Intelligence is opt-in. If you choose not to enable it during onboarding, n
 
 **Device identity.** Your app is associated with an anonymous Firebase device ID — a stable per-install identifier used for AI quota tracking and to associate your conversation history within the app. This ID is not linked to your name, Apple ID, or email address. It is stored in your device's Keychain and survives app updates but is reset on reinstall.
 
-**What our AI service provider does not do.** Your data is not retained by our AI service provider after your response is generated, and is not used to train AI models. For details, refer to our AI service provider's data processing terms.
+**What our AI service provider does not do.** Your data is not used to train AI models. Our AI service provider deletes requests and responses within 30 days, unless it has to keep them longer to enforce its usage policy or to comply with the law. For details, refer to our AI service provider's data processing terms.
 
 **AI transparency statement: Garmin data.** Garmin data is included in an AI request only if you turn on **Settings, Enva Intelligence, Use Garmin data**, which is off by default. When it is on, computed summaries from your Garmin data (for example, your average sleep or Body Battery) can be part of the context sent to our AI service provider, Anthropic, to generate your response. Raw Garmin records are not sent. You can turn this off at any time, and it stops all future use of Garmin data in AI requests. Garmin data, and anything derived from it, is never used to train, evaluate, or improve AI models, by us or by our AI service provider.
 

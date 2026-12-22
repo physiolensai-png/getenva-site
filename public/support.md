@@ -4,7 +4,7 @@ description: "Answers about syncing, Apple Watch workouts, blood work, Enva Inte
 url: https://getenva.ai/support
 markdown_url: https://getenva.ai/support.md
 site: Enva
-last_modified: 2026-12-21
+last_modified: 2026-12-22
 ---
 
 # We're here to help.
@@ -67,11 +67,11 @@ Search the food catalog first, which includes restaurant menu items and alcohol,
 
 ### How do I add blood work?
 
-There are two ways: upload a lab PDF or enter the values by hand. Enva Intelligence only brings your labs into an answer when you ask about them.
+There are two ways: upload a lab PDF or enter the values by hand. With Enva Intelligence on, your blood work can be part of a chat answer.
 
 ### What can I ask Enva Intelligence, and how many questions do I get?
 
-Ask about your training, food, sleep, recovery and labs, have it build a workout from the equipment you have, find a recipe, or explain what a score means. You can ask up to 20 questions a day. It answers from your own data, using the part that fits your question, and blood work is only included when you ask about it. It is not medical advice.
+Ask about your training, food, sleep, recovery and labs, have it build a workout from the equipment you have, find a recipe, or explain what a score means. You can ask up to 20 questions a day. It answers from your own data, using the part that fits your question. It is not medical advice.
 
 ### Is my health data safe?
 

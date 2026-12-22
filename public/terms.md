@@ -4,14 +4,14 @@ description: "The terms for using Enva, including your account, subscriptions, h
 url: https://getenva.ai/terms
 markdown_url: https://getenva.ai/terms.md
 site: Enva
-last_modified: 2026-12-13
+last_modified: 2026-12-22
 ---
 
 # Terms of Service
 
 *Legal*
 
-Last updated: December 13, 2026
+Last updated: December 22, 2026
 
 Let's be straightforward with each other.
 
@@ -52,7 +52,7 @@ Here's exactly what does and doesn't leave your device.
 - **Garmin data (only if you connect Garmin).** Garmin sends your data to a server rather than letting your phone request it, so it passes through our backend on Google Cloud. We keep it only until your phone has received it, delete it then, and in any case delete it within 30 days. It is never sold, and Garmin data is never used to train AI models. It reaches our AI service provider only if you turn on Garmin data for Enva Intelligence. See [Privacy Policy §2F](https://getenva.ai/privacy#garmin).
 - **Bug reports.** If you submit a bug report through Settings → Report a Bug, we collect your written description, up to 30 recent in-app events, device information, and an optional screenshot you choose to attach.
 - **Crash diagnostics.** If the app crashes or hangs, Apple's MetricKit produces a diagnostic report (no health data) that the app forwards to our backend on Google Cloud.
-- **Recipes, meals and documents (opt-in).** If you use Enva Intelligence to estimate a meal, import or create a recipe, or read a photo or document, what you type, paste or upload is sent to our AI service provider through our backend to produce the result. It is not stored.
+- **Recipes, meals and documents (opt-in).** If you use Enva Intelligence to estimate a meal, import or create a recipe, or read a photo or document, what you type, paste or upload is sent to our AI service provider through our backend to produce the result. Our backend does not store it, and our AI service provider deletes it within 30 days unless it has to keep it longer for safety or legal reasons.
 - **AI feedback and support tickets.** If you rate an AI response, we record which part of the app and which prompt version it came from. If you send a support ticket, we collect what you wrote and basic device information. See [Privacy Policy §2E](https://getenva.ai/privacy#ai).
 
 **Anonymous device identity.** Your app is associated with an anonymous Firebase device ID — a stable per-install identifier used for AI quota tracking. It is not linked to your name or Apple ID.
