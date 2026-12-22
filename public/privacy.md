@@ -86,7 +86,7 @@ Enva Intelligence is opt-in. If you choose not to enable it during onboarding, n
 
 - **All AI features** include a biometric baseline: recent HRV, resting heart rate, sleep score, recovery score, VO₂ Max estimate, and training load metrics — all as computed aggregates, never as raw timestamped records.
 - **Body and Insights features** additionally include: weight, BMI, and body fat percentage (if you've entered them), and nutrition macro totals.
-- **AI Chat** additionally includes: blood work values you've imported, goal notes you've typed, and the messages in your current conversation.
+- **AI Chat** additionally includes: blood work values you've imported (only if you turn on Include blood work in Settings, which is off by default), goal notes you've typed, and the messages in your current conversation.
 - **Workout analysis** additionally includes: session notes you've typed for that workout.
 - **Cycle phase** is included only if you turned on Cycle Tracking and also turned on "Share with Enva Intelligence" there (off by default): the current phase name (during a period this can include a flow level such as Heavy) and short plain-language notes when something looks different from your usual pattern. Never your logged dates or symptoms. See Section 2.
 - **Recipes and meals** include what you type or paste to use them: a description of a meal, a pasted recipe, the ingredients you have, how long you have, and any foods to avoid. Screenshots of recipes are read on your phone first, and only the text is sent. Our backend uses this only to produce the result. It does not store it or write it to its logs.

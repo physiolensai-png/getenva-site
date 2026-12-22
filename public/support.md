@@ -43,7 +43,7 @@ Enva is coming soon to iPhone and Apple Watch. Join the [waitlist](https://geten
 
 ### Which devices and apps does Enva support?
 
-At launch, Enva connects with Apple Watch, Oura Ring, Peloton, and Orangetheory. Garmin, Whoop, and Fitbit are coming soon. We build direct connections to each ecosystem so you get the full, unflattened data, not just what Apple Health captures.
+At launch, Enva connects with Apple Watch, Oura Ring, Peloton, and Orangetheory. Garmin, Whoop, and Fitbit are coming soon. Apple Watch data comes through Apple Health. Enva connects directly to Oura, Peloton and Orangetheory, so you get more from those than Apple Health captures.
 
 ### Do I need an Apple Watch?
 
@@ -67,7 +67,7 @@ Search the food catalog first, which includes restaurant menu items and alcohol,
 
 ### How do I add blood work?
 
-There are two ways: upload a lab PDF or enter the values by hand. With Enva Intelligence on, your blood work can be part of a chat answer.
+There are two ways: upload a lab PDF or enter the values by hand. Your blood work is part of Enva Intelligence chat answers only if you turn on Include blood work in Settings, which is off by default.
 
 ### What can I ask Enva Intelligence, and how many questions do I get?
 
@@ -75,7 +75,7 @@ Ask about your training, food, sleep, recovery and labs, have it build a workout
 
 ### Is my health data safe?
 
-Yes. Most of Enva's processing happens on your device: your Enva Health Score, Biological Age, and recovery trends are all computed on your phone. When deeper AI coaching has to run off-device, it uses an enterprise-secure model that cannot use your data for training. We never sell your data. Read the full [Privacy Policy](https://getenva.ai/privacy).
+Yes. Most of Enva's processing happens on your device: your Enva Health Score, Biological Age, and recovery trends are all computed on your phone. When deeper AI coaching has to run off-device, it uses a third-party AI provider that does not use your data to train models. We never sell your data. Read the full [Privacy Policy](https://getenva.ai/privacy).
 
 ### Can I back up or delete my data?
 
