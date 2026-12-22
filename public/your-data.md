@@ -4,7 +4,7 @@ description: "Your Health Score, Biological Age, sleep and recovery score, and a
 url: https://getenva.ai/your-data
 markdown_url: https://getenva.ai/your-data.md
 site: Enva
-last_modified: 2026-12-21
+last_modified: 2026-12-22
 ---
 
 # Your numbers, scored against you.

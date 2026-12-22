@@ -42,7 +42,7 @@ Here's exactly what does and doesn't leave your device.
 ### What stays on your device
 
 - All Apple Health data and raw data imported from third-party integrations
-- Your personal profile, fitness history, and AI conversation history
+- Your personal profile and fitness history
 - Everything that makes Enva useful to you
 
 ### What leaves your device, and what it is

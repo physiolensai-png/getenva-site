@@ -4,7 +4,7 @@ description: "Enva is a health app for iPhone and Apple Watch. It turns your tra
 url: https://getenva.ai/
 markdown_url: https://getenva.ai/index.md
 site: Enva
-last_modified: 2026-12-21
+last_modified: 2026-12-22
 ---
 
 # See how it all connects.

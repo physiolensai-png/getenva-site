@@ -4,7 +4,7 @@ description: "Build a workout around the equipment you have, run it on Apple Wat
 url: https://getenva.ai/workouts
 markdown_url: https://getenva.ai/workouts.md
 site: Enva
-last_modified: 2026-12-21
+last_modified: 2026-12-22
 ---
 
 # A workout built for what you have.
