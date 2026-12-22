@@ -4,7 +4,7 @@ description: "Your Health Score, Biological Age, sleep and recovery score, and a
 url: https://getenva.ai/your-data
 markdown_url: https://getenva.ai/your-data.md
 site: Enva
-last_modified: 2026-11-17
+last_modified: 2026-12-21
 ---
 
 # Your numbers, scored against you.
@@ -13,17 +13,17 @@ last_modified: 2026-11-17
 
 Enva compares you with your own baseline, not a population chart. It turns what your body does into a number for this week, a number for the long run, and a plan for today.
 
-**Health Score**
+**Enva Health Score**
 
 ## One number for how this week is going.
 
-Your watch shows resting heart rate, HRV, sleep and VO₂ Max each on its own. The Enva Health Score reads them together, in three pillars, each scored against your own baseline.
+Your watch shows resting heart rate, HRV, sleep and VO₂ Max each on its own. The Enva Health Score reads them together, in up to six pillars. A pillar counts only when there is enough real data behind it.
 
 **Readiness**
 
 How recovered you are. A 7-day average of recovery, weighted by sleep quality and the training load before it.
 
-**Load quality**
+**Load**
 
 Whether this week's volume fits. Your weekly training against what your body is used to over the last 42 days.
 
@@ -31,13 +31,25 @@ Whether this week's volume fits. Your weekly training against what your body is 
 
 The direction you're heading. The 6-week trend in VO₂ Max, HRV and training load. A build or a taper is read in context, not as a decline.
 
+**Activity**
+
+Your daily steps across the week.
+
+**Nutrition**
+
+How close you are to your calorie and macro targets, once you have logged at least 3 days.
+
+**Vitals**
+
+Glucose and blood pressure, once you have readings on at least 3 days.
+
 ![Health Score screen with its pillar breakdown](https://getenva.ai/screens/v2/score-health.jpg)
 
 ### Where your score sits.
 
 Score bands: Needs Work 0 to 39, Fair 40 to 59, Good 60 to 77, Excellent 78 to 100
 
-A lower score after a hard week is not a warning. It is the pillar breakdown doing its job. See which pillar is down first: load quality dropping after a big week is expected, while readiness dropping when you have not trained hard is worth a closer look. When readiness climbs back while load quality stays high, your body is adapting.
+A lower score after a hard week is not a warning. It is the pillar breakdown doing its job. See which pillar is down first: load dropping after a big week is expected, while readiness dropping when you have not trained hard is worth a closer look. When readiness climbs back while load stays high, your body is adapting.
 
 Tap the score and Enva Intelligence explains what is pulling it down, what is holding it up, and the single biggest lever.
 

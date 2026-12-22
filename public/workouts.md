@@ -4,7 +4,7 @@ description: "Build a workout around the equipment you have, run it on Apple Wat
 url: https://getenva.ai/workouts
 markdown_url: https://getenva.ai/workouts.md
 site: Enva
-last_modified: 2026-11-17
+last_modified: 2026-12-21
 ---
 
 # A workout built for what you have.
@@ -76,7 +76,7 @@ Sessions to match: ask for a block that fixes the weakness you named, built from
 
 ## Training is the input.
 
-Your training load is one of the three pillars of the Health Score, and it decides how tomorrow's recovery reads. [See how your scores work](https://getenva.ai/your-data), or [ask Enva what to train today](https://getenva.ai/intelligence).
+Your training load is one of the pillars of the Enva Health Score, and it decides how tomorrow's recovery reads. [See how your scores work](https://getenva.ai/your-data), or [ask Enva what to train today](https://getenva.ai/intelligence).
 
 ### Suggestions, not prescriptions.
 

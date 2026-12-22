@@ -4,7 +4,7 @@ description: "Answers about syncing, Apple Watch workouts, blood work, Enva Inte
 url: https://getenva.ai/support
 markdown_url: https://getenva.ai/support.md
 site: Enva
-last_modified: 2026-12-13
+last_modified: 2026-12-21
 ---
 
 # We're here to help.
@@ -75,7 +75,7 @@ Ask about your training, food, sleep, recovery and labs, have it build a workout
 
 ### Is my health data safe?
 
-Yes. Most of Enva's processing happens on your device: your Health Score, Biological Age, and recovery trends are all computed on your phone. When deeper AI coaching has to run off-device, it uses an enterprise-secure model that cannot use your data for training. We never sell your data. Read the full [Privacy Policy](https://getenva.ai/privacy).
+Yes. Most of Enva's processing happens on your device: your Enva Health Score, Biological Age, and recovery trends are all computed on your phone. When deeper AI coaching has to run off-device, it uses an enterprise-secure model that cannot use your data for training. We never sell your data. Read the full [Privacy Policy](https://getenva.ai/privacy).
 
 ### Can I back up or delete my data?
 
@@ -83,7 +83,7 @@ Yes to both, from Settings. Enva keeps a backup of everything you entered (manua
 
 ### What is the Enva Health Score and how is it calculated?
 
-A single score from 0 to 100 for how your week is going, read from three pillars, each scored against your own baseline: Readiness, Load quality and Trajectory. Readiness is how recovered you are, Load quality is whether this week's training fits what your body is used to, and Trajectory is the 6-week direction of VO₂ Max, HRV and training load. Scores run Needs Work (0 to 39), Fair (40 to 59), Good (60 to 77) and Excellent (78 to 100). A lower score after a hard week is not a warning. See [Your data](https://getenva.ai/your-data) for the breakdown.
+A single score from 0 to 100 for how your week is going, built from up to six pillars: Readiness (recovery and sleep), Load (this week's training compared with your usual), Trajectory (your 6-week direction), Activity (daily steps), Nutrition (how close you are to your targets) and Vitals (glucose and blood pressure). A pillar counts only when there is enough real data behind it, and missing data never lowers your score. Scores run Needs Work (0 to 39), Fair (40 to 59), Good (60 to 77) and Excellent (78 to 100). A lower score after a hard week is not a warning. See [Your data](https://getenva.ai/your-data) for the breakdown.
 
 ### What is Biological Age and how is it calculated?
 

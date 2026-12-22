@@ -4,7 +4,7 @@ description: "Enva is a health app for iPhone and Apple Watch. It turns your tra
 url: https://getenva.ai/
 markdown_url: https://getenva.ai/index.md
 site: Enva
-last_modified: 2026-11-16
+last_modified: 2026-12-21
 ---
 
 # See how it all connects.
@@ -132,7 +132,7 @@ No. Enva is a wellness app, not a medical device. It does not diagnose or treat 
 
 ### Where does my health data go?
 
-Your Health Score and Biological Age are worked out on your phone. Enva Intelligence is off until you turn it on, it receives summaries rather than raw sensor data, and your data is never used to train models. Read the [privacy policy](https://getenva.ai/privacy#enva-intelligence).
+Your Enva Health Score and Biological Age are worked out on your phone. Enva Intelligence is off until you turn it on, it receives summaries rather than raw sensor data, and your data is never used to train models. Read the [privacy policy](https://getenva.ai/privacy#enva-intelligence).
 
 **Early access**
 
