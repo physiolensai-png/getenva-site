@@ -145,9 +145,26 @@ Your Recovery score is a readout, not a dial. Recovery Actions is the input side
 
 - Some items check themselves, like your protein goal.
 - You tick the rest: caffeine cut-off, daylight, sleep and water.
+- Finishing your habits can add up to 4 points to Recovery.
 - It sits on your Home Screen as a widget, so you can tick as you go.
 
 ![A Recovery actions checklist widget next to Net energy and Hydration widgets](https://getenva.ai/screens/v2/widgets/energy-water-recovery.png)
+
+**Also tracked**
+
+## Through the day, and over the season.
+
+### Battery.
+
+A 0 to 100 picture of how much of your day's energy is left, built from last night's recovery and your workouts. It is a simple model, not a measurement.
+
+### VO₂ Max and heart rate recovery.
+
+Follow your estimated VO₂ Max and how fast your heart rate drops after hard efforts, with rating scales for your age and your best results by workout type.
+
+### Learn more, with sources.
+
+Health screens end in short articles that say what a number is, how Enva works it out and where its limits are, with studies and guidelines linked.
 
 **How it fits together**
 

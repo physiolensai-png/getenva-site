@@ -28,7 +28,7 @@ Enva is a health tracking app for iPhone and Apple Watch. It brings your trainin
 
 7 days free when we launch. Then $12.99 a month.
 
-![Enva Intelligence answering a question about HRV using workouts, sleep and food](https://getenva.ai/screens/v2/hero-phone.jpg)
+![Enva home screen on iPhone with today's recovery, sleep, battery and training week](https://getenva.ai/screens/v2/hero-phone.jpg)
 
 ![Enva on Apple Watch showing today's Health Score](https://getenva.ai/screens/v2/hero-watch.png)
 
@@ -38,7 +38,7 @@ Enva is a health tracking app for iPhone and Apple Watch. It brings your trainin
 
 ## Your age in years. Your day in one number.
 
-Biological Age shows where your habits are taking you over months. The Health Score shows how today is going. Both come from the same sleep, training, nutrition and lab data, and both explain what moved them.
+Biological Age shows where your habits are taking you over months. The Health Score shows how today is going. Both read your sleep, training and nutrition. Biological Age also reads your labs and body composition. Both explain what moved them.
 
 - Biological Age estimate that improves as you add labs
 - Daily Health Score that works with a watch alone
@@ -78,6 +78,10 @@ Scan, search or describe a meal and the day's calories, macros and micronutrient
 - Peloton rides and Apple Watch workouts
 - Body scans, including hydrostatic testing and DEXA
 
+![Nutrition plan with calories, protein, carbs, fat and water for the day](https://getenva.ai/screens/v2/still-food.jpg)
+
+![Training tab with the next focus and the week's training load](https://getenva.ai/screens/v2/still-training.jpg)
+
 **Blood work**
 
 ## Your labs, next to your training.
@@ -89,19 +93,23 @@ Upload a PDF or a photo of a lab report, or enter results by hand. Anything Enva
 - Trends once you have two results
 - Delete any result at any time
 
+![Blood work results from the latest panel](https://getenva.ai/screens/v2/still-labs.jpg)
+
 **Enva Intelligence**
 
 ## An assistant that has read all of it.
 
-Ask in plain language. Enva reads your workouts, food, sleep and labs together, and answers from your own numbers.
+Ask in plain language. Enva reads your workouts, food and sleep together, plus your blood work once you switch it on, and answers from your own numbers.
 
-You ask what to focus on in training. Enva reads 18 sessions, 7 nights of sleep, your HRV baseline, your food log and your latest blood panel, then gives one answer.
+You ask what to focus on in training. Enva reads 18 sessions, 7 nights of sleep, your HRV baseline, your food log and, if you turn it on, your latest blood panel, then gives one answer.
 
 ### Build your workout plan.
 
 Around your goal, your schedule and the classes you already love. Ask for a Hyrox block, a strength cycle or a lighter week.
 
 Or tell Enva what equipment you have, from a full gym to a single pair of dumbbells, and it builds the session around exactly that.
+
+![A two-week strength program on a calendar](https://getenva.ai/screens/v2/still-program.jpg)
 
 ### Find your next meal.
 
@@ -111,7 +119,7 @@ Add your own recipes, or ask for new ones based on what you have on hand. Turn a
 
 ### Connect everything.
 
-One answer from your watch, your food log and your lab results, together.
+One answer from your watch, your food log and your lab results, together. Lab results join in when you turn on Include blood work, which is off by default.
 
 ### Your data stays yours.
 
@@ -120,6 +128,14 @@ One answer from your watch, your food log and your lab results, together.
 - Delete everything anytime
 
 [Read the privacy policy](https://getenva.ai/privacy#enva-intelligence)
+
+### Also inside.
+
+- Supplement scanning and a summary for your doctor
+- Cycle tracking
+- Blood pressure and glucose
+- Your choice of units
+- On-device backup and restore
 
 **Quick answers**
 
@@ -167,7 +183,7 @@ Source: https://getenva.ai/intelligence
 
 *Enva Intelligence, your AI health coach*
 
-Type a question in plain words. Enva answers from your own Apple Health data, workouts, sleep, food and labs, with the numbers in the reply, so you can see why it said what it said.
+Type a question in plain words. Enva answers from your own Apple Health data, workouts, sleep, food and, if you turn it on, blood work, with the numbers in the reply, so you can see why it said what it said.
 
 A real reply from the app, shown in full. The colours are added here to show where each number came from.
 
@@ -271,6 +287,24 @@ Say what is in the kitchen. Enva suggests recipes sized to what you have left, w
 
 Describe the dish and where it came from. You get a serving weight, macros and micronutrients, marked as an estimate.
 
+**In the app**
+
+## Ask from any page.
+
+One chat button floats on every page, so a question is never more than a tap away.
+
+### Questions ready to tap.
+
+Open chat from Training, Body, Nutrition or Insights and Enva offers a few questions about that page, once you have data to answer them.
+
+### Share what it said.
+
+Send a chat to a coach, a clinician or yourself as plain text, or press and hold one message to copy it. Nothing is shared unless you tap.
+
+### 20 questions a day.
+
+Every subscriber gets the same daily allowance. A count appears once you are halfway, and it resets at midnight Pacific.
+
 **Trust**
 
 ## What it does with your data, and what it won't do.
@@ -281,7 +315,8 @@ Describe the dish and where it came from. You get a serving weight, macros and m
 - Scores are computed on your phone.
 - When on, Enva sends computed summaries, not raw sensor data, to a third-party AI provider.
 - It is never used to train AI models, and never sold.
-- Your chat history stays on your phone.
+- Your chat is held in your phone's memory and is not saved. We do not keep a copy.
+- Blood work is included only if you turn on Include blood work, which is off by default.
 
 [See exactly what is sent](https://getenva.ai/privacy#enva-intelligence)
 
@@ -329,6 +364,8 @@ Say what is in the kitchen, how long you have and what you want. Mention any all
 
 Cook from a checklist and steps, and send the recipe to Notes or anywhere else.
 
+Turn it into a shopping list, untick what you already have, and share the rest to Reminders, Notes or any app.
+
 **You type** Chicken thighs, rice, broccoli. 30 minutes. High protein, no dairy.
 
 ### Already found a recipe?
@@ -346,6 +383,8 @@ Describe the meal and where it came from. Enva returns a serving weight, macros 
 Keep it for next time, or log it once and move on.
 
 **You type** Chicken vindaloo and naan from the Indian place on 4th.
+
+![Nutrition plan with calories, protein, carbs, fat and water for the day](https://getenva.ai/screens/v2/still-food.jpg)
 
 **Then it's logged**
 
@@ -385,6 +424,8 @@ Source: https://getenva.ai/workouts
 
 Tell Enva your goal, your time and the equipment in front of you, from a full gym to a single pair of dumbbells. It writes the session and runs it on your Apple Watch.
 
+![A two-week strength program on a calendar](https://getenva.ai/screens/v2/still-program.jpg)
+
 **Three ways in**
 
 ## Start where you are.
@@ -395,9 +436,13 @@ Use a ready-made session, build your own, or let Enva write one for you. They al
 
 A library of curated sessions, from strength blocks to HIIT. Open one, change what you like, and go.
 
+![Ready-made and recent workout templates](https://getenva.ai/screens/v2/still-templates.jpg)
+
 ### Make your own.
 
 Choose your movements, sets and reps from a catalogue of exercises grouped by the equipment they need. Save it to My Templates.
+
+![Logging sets, weights and reps for each movement](https://getenva.ai/screens/v2/still-logger.jpg)
 
 ### Have it written for you.
 
@@ -428,6 +473,9 @@ Log each set with its weight and reps, then watch the trend for that movement bu
 
 - Weight and reps for every set
 - A progression view for each movement
+- Two-week programs for full, upper or lower body, built around your equipment, 3 to 5 days a week
+- Heavier and lighter days, with week two adding weight or a set
+- Add the sessions to your calendar
 - Orangetheory, Peloton and Apple Watch sessions in the same history, with no double counting
 
 ![Strength progress for one movement over time](https://getenva.ai/screens/v2/strength-progress.png)
@@ -439,6 +487,8 @@ Log each set with its weight and reps, then watch the trend for that movement bu
 Set a target time and a race date for a HYROX race, a DEKA event, a Dri-Tri, an Orangetheory benchmark, or any goal with a finish line. Enva reorganizes your training around it.
 
 Diagram: training moves through four phases to race day, a projected finish time is shown as a range around your goal, and one input is named as the weekly limiter
+
+![A 5k goal with what to focus on and the training approach](https://getenva.ai/screens/v2/still-goal.jpg)
 
 ![Race results with run and station splits](https://getenva.ai/screens/v2/hyrox-splits.png)
 
@@ -608,9 +658,26 @@ Your Recovery score is a readout, not a dial. Recovery Actions is the input side
 
 - Some items check themselves, like your protein goal.
 - You tick the rest: caffeine cut-off, daylight, sleep and water.
+- Finishing your habits can add up to 4 points to Recovery.
 - It sits on your Home Screen as a widget, so you can tick as you go.
 
 ![A Recovery actions checklist widget next to Net energy and Hydration widgets](https://getenva.ai/screens/v2/widgets/energy-water-recovery.png)
+
+**Also tracked**
+
+## Through the day, and over the season.
+
+### Battery.
+
+A 0 to 100 picture of how much of your day's energy is left, built from last night's recovery and your workouts. It is a simple model, not a measurement.
+
+### VO₂ Max and heart rate recovery.
+
+Follow your estimated VO₂ Max and how fast your heart rate drops after hard efforts, with rating scales for your age and your best results by workout type.
+
+### Learn more, with sources.
+
+Health screens end in short articles that say what a number is, how Enva works it out and where its limits are, with studies and guidelines linked.
 
 **How it fits together**
 
@@ -650,7 +717,7 @@ Source: https://getenva.ai/widgets
 
 *Health widgets for iPhone*
 
-14 widgets, plus Lock Screen versions, put your scores, nutrition and recovery on the Home Screen and Lock Screen. Pick the ones you check most.
+15 widgets, plus Lock Screen versions, put your scores, nutrition and recovery on the Home Screen and Lock Screen. Pick the ones you check most.
 
 ![Enva widgets: a Health Score ring, a Today table with recovery, sleep and output, and Nutrition dials](https://getenva.ai/screens/v2/widgets/score-today-nutrition.png)
 
@@ -659,6 +726,12 @@ Source: https://getenva.ai/widgets
 ## Pick the numbers you check most.
 
 Shown with sample data. A good starter set: Health Score for the headline, Recovery Actions for the day, and Hydration so you can log water from the Home Screen.
+
+![Dashboard widget with net energy, hydration, recovery, sleep, output and health vitals](https://getenva.ai/screens/widgets/dashboard.jpg)
+
+### Dashboard
+
+Net energy, hydration, recovery, sleep, output and your vitals on one large widget. Tap a block to open that page, or log a glass of water in place.
 
 ![Health Score widget](https://getenva.ai/screens/widgets/health-score.jpg)
 

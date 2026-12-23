@@ -4,14 +4,14 @@ description: "Enva Intelligence is an AI health coach that answers from your App
 url: https://getenva.ai/intelligence
 markdown_url: https://getenva.ai/intelligence.md
 site: Enva
-last_modified: 2026-11-17
+last_modified: 2026-12-22
 ---
 
 # Ask it like you'd ask a coach.
 
 *Enva Intelligence, your AI health coach*
 
-Type a question in plain words. Enva answers from your own Apple Health data, workouts, sleep, food and labs, with the numbers in the reply, so you can see why it said what it said.
+Type a question in plain words. Enva answers from your own Apple Health data, workouts, sleep, food and, if you turn it on, blood work, with the numbers in the reply, so you can see why it said what it said.
 
 A real reply from the app, shown in full. The colours are added here to show where each number came from.
 
@@ -115,6 +115,24 @@ Say what is in the kitchen. Enva suggests recipes sized to what you have left, w
 
 Describe the dish and where it came from. You get a serving weight, macros and micronutrients, marked as an estimate.
 
+**In the app**
+
+## Ask from any page.
+
+One chat button floats on every page, so a question is never more than a tap away.
+
+### Questions ready to tap.
+
+Open chat from Training, Body, Nutrition or Insights and Enva offers a few questions about that page, once you have data to answer them.
+
+### Share what it said.
+
+Send a chat to a coach, a clinician or yourself as plain text, or press and hold one message to copy it. Nothing is shared unless you tap.
+
+### 20 questions a day.
+
+Every subscriber gets the same daily allowance. A count appears once you are halfway, and it resets at midnight Pacific.
+
 **Trust**
 
 ## What it does with your data, and what it won't do.
@@ -125,7 +143,8 @@ Describe the dish and where it came from. You get a serving weight, macros and m
 - Scores are computed on your phone.
 - When on, Enva sends computed summaries, not raw sensor data, to a third-party AI provider.
 - It is never used to train AI models, and never sold.
-- Your chat history stays on your phone.
+- Your chat is held in your phone's memory and is not saved. We do not keep a copy.
+- Blood work is included only if you turn on Include blood work, which is off by default.
 
 [See exactly what is sent](https://getenva.ai/privacy#enva-intelligence)
 

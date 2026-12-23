@@ -13,6 +13,8 @@ last_modified: 2026-12-22
 
 Tell Enva your goal, your time and the equipment in front of you, from a full gym to a single pair of dumbbells. It writes the session and runs it on your Apple Watch.
 
+![A two-week strength program on a calendar](https://getenva.ai/screens/v2/still-program.jpg)
+
 **Three ways in**
 
 ## Start where you are.
@@ -23,9 +25,13 @@ Use a ready-made session, build your own, or let Enva write one for you. They al
 
 A library of curated sessions, from strength blocks to HIIT. Open one, change what you like, and go.
 
+![Ready-made and recent workout templates](https://getenva.ai/screens/v2/still-templates.jpg)
+
 ### Make your own.
 
 Choose your movements, sets and reps from a catalogue of exercises grouped by the equipment they need. Save it to My Templates.
+
+![Logging sets, weights and reps for each movement](https://getenva.ai/screens/v2/still-logger.jpg)
 
 ### Have it written for you.
 
@@ -56,6 +62,9 @@ Log each set with its weight and reps, then watch the trend for that movement bu
 
 - Weight and reps for every set
 - A progression view for each movement
+- Two-week programs for full, upper or lower body, built around your equipment, 3 to 5 days a week
+- Heavier and lighter days, with week two adding weight or a set
+- Add the sessions to your calendar
 - Orangetheory, Peloton and Apple Watch sessions in the same history, with no double counting
 
 ![Strength progress for one movement over time](https://getenva.ai/screens/v2/strength-progress.png)
@@ -67,6 +76,8 @@ Log each set with its weight and reps, then watch the trend for that movement bu
 Set a target time and a race date for a HYROX race, a DEKA event, a Dri-Tri, an Orangetheory benchmark, or any goal with a finish line. Enva reorganizes your training around it.
 
 Diagram: training moves through four phases to race day, a projected finish time is shown as a range around your goal, and one input is named as the weekly limiter
+
+![A 5k goal with what to focus on and the training approach](https://getenva.ai/screens/v2/still-goal.jpg)
 
 ![Race results with run and station splits](https://getenva.ai/screens/v2/hyrox-splits.png)
 

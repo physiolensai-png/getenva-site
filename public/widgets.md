@@ -4,14 +4,14 @@ description: "Health widgets for the iPhone Home Screen and Lock Screen: Health 
 url: https://getenva.ai/widgets
 markdown_url: https://getenva.ai/widgets.md
 site: Enva
-last_modified: 2026-11-17
+last_modified: 2026-12-22
 ---
 
 # Your day, without opening the app.
 
 *Health widgets for iPhone*
 
-14 widgets, plus Lock Screen versions, put your scores, nutrition and recovery on the Home Screen and Lock Screen. Pick the ones you check most.
+15 widgets, plus Lock Screen versions, put your scores, nutrition and recovery on the Home Screen and Lock Screen. Pick the ones you check most.
 
 ![Enva widgets: a Health Score ring, a Today table with recovery, sleep and output, and Nutrition dials](https://getenva.ai/screens/v2/widgets/score-today-nutrition.png)
 
@@ -20,6 +20,12 @@ last_modified: 2026-11-17
 ## Pick the numbers you check most.
 
 Shown with sample data. A good starter set: Health Score for the headline, Recovery Actions for the day, and Hydration so you can log water from the Home Screen.
+
+![Dashboard widget with net energy, hydration, recovery, sleep, output and health vitals](https://getenva.ai/screens/widgets/dashboard.jpg)
+
+### Dashboard
+
+Net energy, hydration, recovery, sleep, output and your vitals on one large widget. Tap a block to open that page, or log a glass of water in place.
 
 ![Health Score widget](https://getenva.ai/screens/widgets/health-score.jpg)
 

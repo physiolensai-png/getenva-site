@@ -4,7 +4,7 @@ description: "Log any recipe in your food tracker. Find one or ask Enva Intellig
 url: https://getenva.ai/meals
 markdown_url: https://getenva.ai/meals.md
 site: Enva
-last_modified: 2026-11-17
+last_modified: 2026-12-22
 ---
 
 # Any recipe, straight into your food log.
@@ -31,6 +31,8 @@ Say what is in the kitchen, how long you have and what you want. Mention any all
 
 Cook from a checklist and steps, and send the recipe to Notes or anywhere else.
 
+Turn it into a shopping list, untick what you already have, and share the rest to Reminders, Notes or any app.
+
 **You type** Chicken thighs, rice, broccoli. 30 minutes. High protein, no dairy.
 
 ### Already found a recipe?
@@ -48,6 +50,8 @@ Describe the meal and where it came from. Enva returns a serving weight, macros 
 Keep it for next time, or log it once and move on.
 
 **You type** Chicken vindaloo and naan from the Indian place on 4th.
+
+![Nutrition plan with calories, protein, carbs, fat and water for the day](https://getenva.ai/screens/v2/still-food.jpg)
 
 **Then it's logged**
 

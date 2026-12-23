@@ -15,7 +15,7 @@ Enva is a health tracking app for iPhone and Apple Watch. It brings your trainin
 
 7 days free when we launch. Then $12.99 a month.
 
-![Enva Intelligence answering a question about HRV using workouts, sleep and food](https://getenva.ai/screens/v2/hero-phone.jpg)
+![Enva home screen on iPhone with today's recovery, sleep, battery and training week](https://getenva.ai/screens/v2/hero-phone.jpg)
 
 ![Enva on Apple Watch showing today's Health Score](https://getenva.ai/screens/v2/hero-watch.png)
 
@@ -25,7 +25,7 @@ Enva is a health tracking app for iPhone and Apple Watch. It brings your trainin
 
 ## Your age in years. Your day in one number.
 
-Biological Age shows where your habits are taking you over months. The Health Score shows how today is going. Both come from the same sleep, training, nutrition and lab data, and both explain what moved them.
+Biological Age shows where your habits are taking you over months. The Health Score shows how today is going. Both read your sleep, training and nutrition. Biological Age also reads your labs and body composition. Both explain what moved them.
 
 - Biological Age estimate that improves as you add labs
 - Daily Health Score that works with a watch alone
@@ -65,6 +65,10 @@ Scan, search or describe a meal and the day's calories, macros and micronutrient
 - Peloton rides and Apple Watch workouts
 - Body scans, including hydrostatic testing and DEXA
 
+![Nutrition plan with calories, protein, carbs, fat and water for the day](https://getenva.ai/screens/v2/still-food.jpg)
+
+![Training tab with the next focus and the week's training load](https://getenva.ai/screens/v2/still-training.jpg)
+
 **Blood work**
 
 ## Your labs, next to your training.
@@ -76,19 +80,23 @@ Upload a PDF or a photo of a lab report, or enter results by hand. Anything Enva
 - Trends once you have two results
 - Delete any result at any time
 
+![Blood work results from the latest panel](https://getenva.ai/screens/v2/still-labs.jpg)
+
 **Enva Intelligence**
 
 ## An assistant that has read all of it.
 
-Ask in plain language. Enva reads your workouts, food, sleep and labs together, and answers from your own numbers.
+Ask in plain language. Enva reads your workouts, food and sleep together, plus your blood work once you switch it on, and answers from your own numbers.
 
-You ask what to focus on in training. Enva reads 18 sessions, 7 nights of sleep, your HRV baseline, your food log and your latest blood panel, then gives one answer.
+You ask what to focus on in training. Enva reads 18 sessions, 7 nights of sleep, your HRV baseline, your food log and, if you turn it on, your latest blood panel, then gives one answer.
 
 ### Build your workout plan.
 
 Around your goal, your schedule and the classes you already love. Ask for a Hyrox block, a strength cycle or a lighter week.
 
 Or tell Enva what equipment you have, from a full gym to a single pair of dumbbells, and it builds the session around exactly that.
+
+![A two-week strength program on a calendar](https://getenva.ai/screens/v2/still-program.jpg)
 
 ### Find your next meal.
 
@@ -98,7 +106,7 @@ Add your own recipes, or ask for new ones based on what you have on hand. Turn a
 
 ### Connect everything.
 
-One answer from your watch, your food log and your lab results, together.
+One answer from your watch, your food log and your lab results, together. Lab results join in when you turn on Include blood work, which is off by default.
 
 ### Your data stays yours.
 
@@ -107,6 +115,14 @@ One answer from your watch, your food log and your lab results, together.
 - Delete everything anytime
 
 [Read the privacy policy](https://getenva.ai/privacy#enva-intelligence)
+
+### Also inside.
+
+- Supplement scanning and a summary for your doctor
+- Cycle tracking
+- Blood pressure and glucose
+- Your choice of units
+- On-device backup and restore
 
 **Quick answers**
 
