@@ -100,9 +100,9 @@ Enva is not intended for users under 18. We do not knowingly collect personal in
 
 Notice regarding automatic renewals and trials
 
-**Free trials.** If you start a free trial offer, your subscription will automatically convert to a paid subscription at the end of the trial period unless cancelled prior. Pursuant to Utah Code § 13-70-201, we will provide clear notice **at least three (3) days before** your trial period expires. That notice will state: (a) the trial expiration date; (b) the exact price to be charged upon conversion; and (c) instructions on how to cancel.
+**Free trials.** If you start a free trial, it converts to a paid subscription at the end of the trial unless you cancel at least 24 hours before it ends. The trial length and the price that follows are shown before you start.
 
-**Automatic renewal.** Enva subscriptions renew automatically. By subscribing, you authorize recurring charges to your payment method through the Apple App Store. **Monthly plans** automatically renew each month until you cancel. **Annual plans** automatically renew each year. Pursuant to Utah Code § 13-70-201, for any paid term longer than 45 days, we will send written notice no fewer than **30 days and no more than 60 days** before your renewal date. That notice will state the renewal date, total renewal cost, and cancellation steps. Apple may also send renewal reminders through your Apple ID account.
+**Automatic renewal.** Enva subscriptions renew automatically, monthly or annually, until you cancel. By subscribing, you authorize recurring charges to your payment method through the Apple App Store. Apple handles billing and any renewal reminders under its own terms. You can see your renewal date and price at any time in your Apple ID subscription settings.
 
 ### How to cancel
 
