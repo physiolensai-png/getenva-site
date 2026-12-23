@@ -1026,7 +1026,7 @@ By using Enva, you agree to this Privacy Policy and our [Terms of Service](https
 We designed Enva so that we don't have to secure your sensitive health data on our servers — because we don't collect raw records in the first place.
 
 - **Local storage.** When you connect Enva to Apple Health or other third-party integrations, that health and fitness data (like your heart rate, sleep metrics, and workout history) is imported and processed **locally on your device**. Individual timestamped records — discrete heart rate samples, GPS tracks, raw sleep stage events — never leave your phone.
-- **Computed summaries, not raw records.** When AI features are enabled, Enva computes aggregate metrics from your data (like your weekly training load or your average sleep score) and sends that computed summary to our AI service to generate a response. The distinction matters: summaries are sent, raw records are not.
+- **Computed summaries, not raw records.** When AI features are enabled, Enva computes aggregate metrics from your data (like your weekly training load or your average sleep score) and sends that computed summary to our AI service to generate a response. The distinction matters: summaries are sent, raw records are not. In AI Chat, that can include figures for a specific day or workout you ask about (Section 3).
 - **One exception: Garmin.** Garmin delivers your data by sending it to a server, not by letting your phone request it. If you connect a Garmin account, your Garmin data passes through our backend on its way to your phone. We keep it only until your phone has received it, as described in Section 2F.
 
 ## 2. Information We Actually Collect (And Why)
@@ -1042,7 +1042,9 @@ While your health data stays on your phone, we do collect a limited amount of in
 
 - **Usage data:** We collect anonymized, non-personally identifiable data about how you use the app (for example, which screens you visit, what features you use, and session frequency). This data does not contain health information.
 - **Device data:** Basic information like your device model, iOS version, and app version — used for crash analysis and compatibility.
-- **Analytics vendor:** We use PostHog for product analytics. Analytics is opt-in: you are asked during onboarding and can change your preference in Settings. PostHog receives an anonymous rotating session ID — not your name, email, or Apple ID. No health data is included.
+- **Analytics vendor:** We use PostHog for product analytics. Analytics is opt-in: you are asked during onboarding and can change your preference in Settings. PostHog receives a random ID created for your install, which stays the same until you delete the app. It is not your name, email, or Apple ID. No health data is included.
+- **Custom exercise names:** If analytics is on and you add a custom exercise, its name, muscle group and the app version are sent to a database we use to improve the exercise library. No account information is attached.
+- **Food and supplement lookups:** When you scan a food or supplement barcode, or search for a food, the barcode or the words you typed are sent to public food and supplement databases, either directly from your phone or through our backend. These lookups carry no name or health data. A service your phone contacts directly receives your IP address.
 
 **C. Bug reports and crash diagnostics**
 
@@ -1068,7 +1070,9 @@ Enva can connect to other health and fitness services, each only with your permi
 
 Data from connected services, including Apple Health, is processed on your device in the same way as the rest of your health data (see Section 1). It is never used for advertising or marketing, never sold, and never shared with data brokers.
 
-If you log food or water in Enva, Enva can also write those entries to Apple Health, only with your permission. Delete All Data in Enva does not remove anything from Apple Health, including entries Enva wrote there. You can delete those in the Health app under Sharing, then Apps, then Enva.
+If you log food or water in Enva, Enva can also write those entries to Apple Health, and the Enva Apple Watch app saves the workouts you record with it, including the route of an outdoor workout. Both happen only with your permission. Delete All Data in Enva does not remove anything from Apple Health, including entries Enva wrote there. You can delete those in the Health app under Sharing, then Apps, then Enva.
+
+**Calendar.** You can add a strength program's sessions to a calendar on your iPhone. If you do, Enva asks for full calendar access, which it needs so you can pick a calendar, so sessions are not added twice, and so a time you change in your calendar shows up in Enva. Enva writes one event for each session, with the session's details, and changes or removes only the events it added. To find its own events it looks through your calendar for the program's dates on your device. It does not keep, upload or share your other events. Your calendar provider (for example iCloud) may sync the events Enva adds, under that provider's terms, and anyone who can see that calendar can see them. Calendar access is optional, and you can turn it off in iOS Settings. You can also share a program as a calendar file instead. Delete All Data does not remove events already in your calendar; remove them from the program first, or delete them in your calendar app.
 
 **Garmin.** If you connect a Garmin account, Enva receives the Garmin Connect data you choose to share: sleep, heart rate variability, resting heart rate, stress, Body Battery, steps, and activities. Garmin sends this data to our backend on Google Cloud, which holds it only so that your phone can collect it. We delete each record from our servers once your phone has received it, and we delete anything your phone has not collected within 30 days. After that it is stored and processed on your device like the rest of your health data.
 
@@ -1084,9 +1088,9 @@ Enva Intelligence is opt-in. If you choose not to enable it during onboarding, n
 
 **What is sent — tiered by feature:**
 
-- **All AI features** include a biometric baseline: recent HRV, resting heart rate, sleep score, recovery score, VO₂ Max estimate, and training load metrics — all as computed aggregates, never as raw timestamped records.
+- **All AI features** include a biometric baseline: your age and sex, recent HRV, resting heart rate, sleep score, recovery score, VO₂ Max estimate, and training load metrics — all as computed aggregates, never as raw timestamped records.
 - **Body and Insights features** additionally include: weight, BMI, and body fat percentage (if you've entered them), and nutrition macro totals.
-- **AI Chat** additionally includes: blood work values you've imported (only if you turn on Include blood work in Settings, which is off by default), goal notes you've typed, and the messages in your current conversation.
+- **AI Chat** additionally includes: blood work values you've imported (only if you turn on Include blood work in Settings, which is off by default), goal notes you've typed, and the messages in your current conversation. When you ask about a particular day, night or period, AI Chat can also look up the specifics on your device and send them, for example one night's sleep stage totals, one workout's duration and heart rate zones, or a day's logged nutrition. These are figures for that session or day, not raw sensor readings.
 - **Workout analysis** additionally includes: session notes you've typed for that workout.
 - **Cycle phase** is included only if you turned on Cycle Tracking and also turned on "Share with Enva Intelligence" there (off by default): the current phase name (during a period this can include a flow level such as Heavy) and short plain-language notes when something looks different from your usual pattern. Never your logged dates or symptoms. See Section 2.
 - **Recipes and meals** include what you type or paste to use them: a description of a meal, a pasted recipe, the ingredients you have, how long you have, and any foods to avoid. Screenshots of recipes are read on your phone first, and only the text is sent. Our backend uses this only to produce the result. It does not store it or write it to its logs.
@@ -1115,7 +1119,7 @@ We only share the limited data we collect (like your email or anonymized analyti
 - **Service providers:** With trusted vendors who help us operate the Services, including:
 
   - **Google Cloud** — backend infrastructure and Firebase services (anonymous device authentication and the backend that routes AI requests). Governed by Google Cloud's Data Processing Addendum.
-  - **PostHog** — product analytics (opt-in only; receives an anonymous session ID and event names, no health data).
+  - **PostHog** — product analytics (opt-in only; receives a random install ID and event names, no health data).
   - **Apple** — subscription billing via the App Store and MetricKit crash diagnostics.
   - **Anthropic**: our AI service provider. Processes computed health summaries on our behalf to generate AI responses when you have enabled Enva Intelligence, and processes Garmin summaries only if you have also turned on Garmin data for AI. See §3 for details.
 - **Legal compliance:** If we are legally required to do so by a valid court order, subpoena, or law enforcement request. We will notify you of any compelled disclosure to the extent permitted by law.
@@ -1237,10 +1241,10 @@ Here's exactly what does and doesn't leave your device.
 ### What leaves your device, and what it is
 
 - **App analytics (opt-in).** If you consent during onboarding, we collect anonymized usage data through PostHog — things like which features you use and session frequency. No health data is included. You can change this preference in Settings at any time.
-- **AI processing (opt-in).** If you enable Enva Intelligence, Enva computes aggregate metrics from your on-device data and sends that computed summary to our AI service provider to generate your response. What is sent is a structured summary — not your raw health records — and is not personally identifiable. Our AI service provider processes it to generate your response and does not retain it afterward. For a full breakdown of what each AI feature sends, see our [Privacy Policy §3](https://getenva.ai/privacy).
+- **AI processing (opt-in).** If you enable Enva Intelligence, Enva computes aggregate metrics from your on-device data and sends that computed summary to our AI service provider to generate your response. What is sent is a structured summary — not your raw health records — and does not include your name or email address. Our AI service provider processes it to generate your response and deletes requests and responses within 30 days, unless it has to keep them longer to enforce its usage policy or to comply with the law. It does not use them to train AI models. For a full breakdown of what each AI feature sends, see our [Privacy Policy §3](https://getenva.ai/privacy).
 - **Garmin data (only if you connect Garmin).** Garmin sends your data to a server rather than letting your phone request it, so it passes through our backend on Google Cloud. We keep it only until your phone has received it, delete it then, and in any case delete it within 30 days. It is never sold, and Garmin data is never used to train AI models. It reaches our AI service provider only if you turn on Garmin data for Enva Intelligence. See [Privacy Policy §2F](https://getenva.ai/privacy#garmin).
 - **Bug reports.** If you submit a bug report through Settings → Report a Bug, we collect your written description, up to 30 recent in-app events, device information, and an optional screenshot you choose to attach.
-- **Crash diagnostics.** If the app crashes or hangs, Apple's MetricKit produces a diagnostic report (no health data) that the app forwards to our backend on Google Cloud.
+- **Crash and error reports.** If the app crashes, hangs or hits an error, it can send a diagnostic report (no health data) to our backend. It sends reports on its own only if you turned on Analytics and Error Reports. Otherwise it asks first, and sends one only if you tap Send.
 - **Recipes, meals and documents (opt-in).** If you use Enva Intelligence to estimate a meal, import or create a recipe, or read a photo or document, what you type, paste or upload is sent to our AI service provider through our backend to produce the result. Our backend does not store it, and our AI service provider deletes it within 30 days unless it has to keep it longer for safety or legal reasons.
 - **AI feedback and support tickets.** If you rate an AI response, we record which part of the app and which prompt version it came from. If you send a support ticket, we collect what you wrote and basic device information. See [Privacy Policy §2E](https://getenva.ai/privacy#ai).
 
