@@ -1084,7 +1084,7 @@ Source: https://getenva.ai/privacy
 
 *Legal*
 
-Last updated: December 22, 2026
+Last updated: December 26, 2026
 
 Let's be straightforward with each other.
 
@@ -1143,7 +1143,7 @@ Enva can connect to other health and fitness services, each only with your permi
 
 Data from connected services, including Apple Health, is processed on your device in the same way as the rest of your health data (see Section 1). It is never used for advertising or marketing, never sold, and never shared with data brokers.
 
-If you log food or water in Enva, Enva can also write those entries to Apple Health, and the Enva Apple Watch app saves the workouts you record with it, including the route of an outdoor workout. Both happen only with your permission. Delete All Data in Enva does not remove anything from Apple Health, including entries Enva wrote there. You can delete those in the Health app under Sharing, then Apps, then Enva.
+Enva also writes some of what you create in it to Apple Health, only with your permission: the food you log (calories, macros, fiber, sugar, sodium, vitamins and minerals, caffeine and alcoholic drinks), the water you log, including from a widget, and any blood pressure readings you type in. The Enva Apple Watch app saves the workouts you record with it, such as strength training and outdoor runs and walks, including heart rate, active energy, distance, steps and the route of an outdoor workout. Delete All Data in Enva does not remove anything from Apple Health, including entries Enva wrote there. You can delete those in the Health app under Sharing, then Apps, then Enva.
 
 **Calendar.** You can add a strength program's sessions to a calendar on your iPhone. If you do, Enva asks for full calendar access, which it needs so you can pick a calendar, so sessions are not added twice, and so a time you change in your calendar shows up in Enva. Enva writes one event for each session, with the session's details, and changes or removes only the events it added. To find its own events it looks through your calendar for the program's dates on your device. It does not keep, upload or share your other events. Your calendar provider (for example iCloud) may sync the events Enva adds, under that provider's terms, and anyone who can see that calendar can see them. Calendar access is optional, and you can turn it off in iOS Settings. You can also share a program as a calendar file instead. Delete All Data does not remove events already in your calendar; remove them from the program first, or delete them in your calendar app.
 
