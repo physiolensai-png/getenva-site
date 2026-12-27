@@ -4,14 +4,14 @@ description: "The terms for using Enva, including your account, subscriptions, h
 url: https://getenva.ai/terms
 markdown_url: https://getenva.ai/terms.md
 site: Enva
-last_modified: 2026-12-22
+last_modified: 2026-12-27
 ---
 
 # Terms of Service
 
 *Legal*
 
-Last updated: December 22, 2026
+Last updated: December 27, 2026
 
 Let's be straightforward with each other.
 
@@ -49,7 +49,6 @@ Here's exactly what does and doesn't leave your device.
 
 - **App analytics (opt-in).** If you consent during onboarding, we collect anonymized usage data through PostHog — things like which features you use and session frequency. No health data is included. You can change this preference in Settings at any time.
 - **AI processing (opt-in).** If you enable Enva Intelligence, Enva computes aggregate metrics from your on-device data and sends that computed summary to our AI service provider to generate your response. What is sent is a structured summary — not your raw health records — and does not include your name or email address. Our AI service provider processes it to generate your response and deletes requests and responses within 30 days, unless it has to keep them longer to enforce its usage policy or to comply with the law. It does not use them to train AI models. For a full breakdown of what each AI feature sends, see our [Privacy Policy §3](https://getenva.ai/privacy).
-- **Garmin data (only if you connect Garmin).** Garmin sends your data to a server rather than letting your phone request it, so it passes through our backend on Google Cloud. We keep it only until your phone has received it, delete it then, and in any case delete it within 30 days. It is never sold, and Garmin data is never used to train AI models. It reaches our AI service provider only if you turn on Garmin data for Enva Intelligence. See [Privacy Policy §2F](https://getenva.ai/privacy#garmin).
 - **Bug reports.** If you submit a bug report through Settings → Report a Bug, we collect your written description, up to 30 recent in-app events, device information, and an optional screenshot you choose to attach.
 - **Crash and error reports.** If the app crashes, hangs or hits an error, it can send a diagnostic report (no health data) to our backend. It sends reports on its own only if you turned on Analytics and Error Reports. Otherwise it asks first, and sends one only if you tap Send.
 - **Recipes, meals and documents (opt-in).** If you use Enva Intelligence to estimate a meal, import or create a recipe, or read a photo or document, what you type, paste or upload is sent to our AI service provider through our backend to produce the result. Our backend does not store it, and our AI service provider deletes it within 30 days unless it has to keep it longer for safety or legal reasons.
