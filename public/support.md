@@ -4,7 +4,7 @@ description: "Answers about syncing, Apple Watch workouts, blood work, Enva Inte
 url: https://getenva.ai/support
 markdown_url: https://getenva.ai/support.md
 site: Enva
-last_modified: 2026-12-22
+last_modified: 2026-12-28
 ---
 
 # We're here to help.
@@ -79,7 +79,7 @@ Yes. Most of Enva's processing happens on your device: your Enva Health Score, B
 
 ### Can I back up or delete my data?
 
-Yes to both, from Settings. Enva keeps a backup of everything you entered (manual workouts, strength, nutrition, supplements, blood work) on your device, and it is part of your iPhone backup if you use one. Settings, Backup and Restore brings it back on a new phone or after a reinstall. Enva does not export that file, except from the screen it shows if it cannot open your data. Data from Apple Health and connected services is not in the file; it re-syncs when you reconnect. Delete All Data permanently removes every session, connected account, and setting from your device. It cannot be undone. It does not remove anything from Apple Health, including nutrition entries and water that Enva wrote there with your permission. To delete those, open the Health app and go to Sharing, then Apps, then Enva. See [About](https://getenva.ai/about) for what this looks like. For any other privacy request, email [privacy@getenva.ai](mailto:privacy@getenva.ai).
+Yes to both, from Settings. Enva keeps a backup of everything you entered (manual workouts, strength, nutrition, supplements, blood work) on your device, and it is part of your iPhone backup if you use one. Settings, Backup and Restore brings it back on a new phone or after a reinstall. Enva does not export that file, except from the screen it shows if it cannot open your data. Data from Apple Health and connected services is generally not in the file; it re-syncs when you reconnect. The exceptions are synced workouts you added to, class details such as strength minutes, and values Enva calculated, such as VO2 Max. Delete All Data permanently removes every session, connected account, and setting from your device. It cannot be undone. It does not remove anything from Apple Health, including nutrition entries and water that Enva wrote there with your permission. To delete those, open the Health app and go to Sharing, then Apps, then Enva. See [About](https://getenva.ai/about) for what this looks like. For any other privacy request, email [privacy@getenva.ai](mailto:privacy@getenva.ai).
 
 ### What is the Enva Health Score and how is it calculated?
 

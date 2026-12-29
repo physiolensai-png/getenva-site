@@ -4,14 +4,14 @@ description: "How Enva handles your health data: what stays on your device, what
 url: https://getenva.ai/privacy
 markdown_url: https://getenva.ai/privacy.md
 site: Enva
-last_modified: 2026-12-27
+last_modified: 2026-12-28
 ---
 
 # Privacy Policy
 
 *Legal*
 
-Last updated: December 27, 2026
+Last updated: December 28, 2026
 
 Let's be straightforward with each other.
 
@@ -118,8 +118,8 @@ We only share the limited data we collect (like your email or anonymized analyti
 
 We use commercially reasonable security measures, including AES-256 encryption at rest and TLS in transit, to protect the limited data we do hold.
 
-- **Health data on-device:** Stored in an encrypted SwiftData database protected by iOS file protection. You control retention. Settings, Delete All Data first asks our servers to delete what they hold for your anonymous ID. If Enva cannot reach them, it tells you and lets you choose to delete on your device only. It then erases everything Enva holds on your device, including its backup file, widget data, and sign-ins to services you connected. Deleting the Enva app also removes your local data. Neither touches what is in Apple Health.
-- **The backup on your device:** Enva keeps a backup file of what you have entered in Enva (not data that came from Apple Health or a connected service), on your device, so you can restore it if something goes wrong. It is included in your own iPhone backup if you use one, and Enva does not upload it. Enva cannot export it, except from the screen it shows if it cannot open your data, where you can choose to save a copy. If you save a copy, it is yours to keep safe: it holds what you entered, such as your food log, body measurements, cycle log, and blood work, and the protection iOS gives the file on your device does not follow the copy. Restoring from a saved file reads it on your device only.
+- **Health data on-device:** Stored in an encrypted SwiftData database protected by iOS file protection. You control retention. Settings, Delete All Data first asks our servers to delete what they hold for your anonymous ID. If Enva cannot reach them, it tells you and lets you choose to delete on your device only. It then erases everything Enva holds on your device, including its backup files, widget data, and sign-ins to services you connected. Deleting the Enva app also removes your local data. Neither touches what is in Apple Health.
+- **The backup on your device:** Enva keeps a backup file of what you have entered in Enva, along with a few earlier copies of it, on your device, so you can restore it if something goes wrong. Data that came from Apple Health or a connected service is generally left out. The exceptions are synced workouts you added to, class details such as strength minutes, and values Enva calculated, such as VO2 Max. These files are included in your own iPhone backup if you use one, and Enva does not upload them. Enva cannot export them, except from the screen it shows if it cannot open your data, where you can choose to save a copy. If you save a copy, it is yours to keep safe: it holds what you entered, such as your food log, body measurements, cycle log, and blood work, and the protection iOS gives the file on your device does not follow the copy. Restoring from a saved file reads it on your device only.
 - **Bug reports:** Retained for up to 12 months and then deleted.
 - **AI feedback:** Ratings are kept for up to 90 days and support tickets for up to 12 months, then deleted.
 - **Generated insights and rejected replies:** A generated insight is kept for up to a day. A reply that fails a safety check is kept for up to 30 days.
@@ -143,7 +143,7 @@ Your health and workout data lives on your phone. You can see everything you ent
 - **Right to delete:** Your health data is on your phone, and you can erase it at any time with Settings, Delete All Data, or by deleting the app. We hold very little else (see Section 2). If you email [privacy@getenva.ai](mailto:privacy@getenva.ai), we will delete anything we can find linked to your email address or device ID, or tell you we have nothing.
 - **Right to correct:** You can edit or remove any entry in the app. For the data we hold, ask us.
 - **Right to opt out of sale or sharing:** We do not sell or share your personal data for targeted advertising. This right is satisfied by our practices.
-- **Right to data portability:** Enva keeps a backup file of what you entered yourself on your device, but it cannot export it, except from the screen it shows if it cannot open your data (see Section 5). Data from Apple Health, Peloton, Orangetheory and other connected services stays with those services, so ask them for a copy of it. If you ask for a copy of what we hold, email us. We do not charge for any of this, and we do not make privacy requests depend on your subscription plan.
+- **Right to data portability:** Enva keeps a backup file of what you entered yourself, and a few earlier copies of it, on your device, but it cannot export them, except from the screen it shows if it cannot open your data (see Section 5). Data from Apple Health, Peloton, Orangetheory and other connected services stays with those services, so ask them for a copy of it. If you ask for a copy of what we hold, email us. We do not charge for any of this, and we do not make privacy requests depend on your subscription plan.
 
 **Scores and calculations.** Enva calculates scores and estimates from your data on your device, such as the Enva Health Score, recovery, and VO2 Max estimates, and shows them to you in the app. We do not keep them on our servers. The methods behind them are proprietary, so the backup file and our responses to requests do not include our formulas or how they are built. Some calculated values may be saved with your records on your device and may appear in a backup file. We will honor your rights as applicable law requires.
 
